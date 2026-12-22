@@ -1,0 +1,22 @@
+{
+    "name": "shake-toggle",
+    "author": "DTmaik",
+    "description": "Turns the screen shake on or off.",
+    "version": "1.0",
+    "options": {
+        "cliName": "Shake Toggle",
+        "guiName": "Shake Toggle",
+        "settingsVersion": 1,
+        "settingsFile": "config.json",
+        "settingsMigrator": "settings_migrator.js"
+    },
+    "servers": [
+        "https://raw.githubusercontent.com/DTmaik/shake-toggle/main/"
+    ],
+    "supportUrl": "https://github.com/DTmaik/shake-toggle/issues",
+    "disableAutoUpdate": false,
+    "conflicts": [
+        "shaker",
+        "camera-control"
+    ]
+}
