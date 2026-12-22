@@ -1,5 +1,7 @@
 # Shake Toggle
 
+A TERA Toolbox mod for Classic TERA.
+
 Turns the screen shake on or off. It is off by default.
 
 ## Commands
